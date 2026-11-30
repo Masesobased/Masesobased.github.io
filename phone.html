@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Превью телефона — NOVAGAMES</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: #0a0a0c;
+        color: #aaa;
+        font-family: system-ui, sans-serif;
+      }
+      .wrap { text-align: center; }
+      .label { margin: 0 0 14px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; }
+      .phone {
+        width: 390px;
+        height: min(844px, 92vh);
+        margin: 0 auto;
+        border: 10px solid #1c1c22;
+        border-radius: 36px;
+        overflow: hidden;
+        box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+        background: #000;
+      }
+      .phone iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+        display: block;
+        background: #000;
+        color-scheme: dark;
+      }
+      a { color: #d4c4ae; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <p class="label">Режим телефона · 390×844</p>
+      <div class="phone">
+        <iframe src="/?preview=phone" title="NOVAGAMES phone"></iframe>
+      </div>
+      <p style="margin-top: 14px; font-size: 13px">
+        <a href="/tablet.html">Планшет</a> · <a href="/">Обычный сайт</a>
+      </p>
+    </div>
+  </body>
+</html>
